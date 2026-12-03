@@ -1,7 +1,7 @@
 url: https://visit.mechelen.be/
-status: down
-code: 500
-responseTime: 1207
-lastUpdated: 2026-12-03T10:04:49.726Z
+status: up
+code: 200
+responseTime: 2191
+lastUpdated: 2026-12-03T21:57:36.728Z
 startTime: 2022-06-30T11:59:16.000Z
 generator: Upptime <https://github.com/upptime/upptime>
