@@ -11,8 +11,8 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.78%",
     "time": 1605,
-    "timeDay": 1090,
-    "timeWeek": 1307,
+    "timeDay": 1164,
+    "timeWeek": 1338,
     "timeMonth": 1544,
     "timeYear": 1597,
     "dailyMinutesDown": {
@@ -38,9 +38,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.96%",
     "time": 1228,
-    "timeDay": 970,
-    "timeWeek": 1403,
-    "timeMonth": 1437,
+    "timeDay": 950,
+    "timeWeek": 1445,
+    "timeMonth": 1448,
     "timeYear": 1239,
     "dailyMinutesDown": {
       "2026-10-21": 203
@@ -58,9 +58,9 @@
     "uptimeMonth": "98.37%",
     "uptimeYear": "98.19%",
     "time": 1703,
-    "timeDay": 2243,
-    "timeWeek": 2247,
-    "timeMonth": 2557,
+    "timeDay": 1765,
+    "timeWeek": 2238,
+    "timeMonth": 2520,
     "timeYear": 1855,
     "dailyMinutesDown": {
       "2026-08-04": 570,
@@ -86,9 +86,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.78%",
     "time": 1021,
-    "timeDay": 1614,
-    "timeWeek": 1223,
-    "timeMonth": 1162,
+    "timeDay": 1819,
+    "timeWeek": 1284,
+    "timeMonth": 1157,
     "timeYear": 998,
     "dailyMinutesDown": {
       "2026-10-22": 745,
@@ -107,9 +107,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.75%",
     "time": 998,
-    "timeDay": 1882,
-    "timeWeek": 1257,
-    "timeMonth": 1085,
+    "timeDay": 2130,
+    "timeWeek": 1329,
+    "timeMonth": 1063,
     "timeYear": 987,
     "dailyMinutesDown": {
       "2026-03-29": 181,
@@ -122,16 +122,16 @@
     "url": "https://www.justgoe.be/",
     "icon": "https://icons.duckduckgo.com/ip3/www.justgoe.be.ico",
     "slug": "just-goe",
-    "status": "up",
+    "status": "down",
     "uptime": "99.69%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.98%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "98.75%",
-    "time": 845,
-    "timeDay": 647,
-    "timeWeek": 719,
-    "timeMonth": 827,
+    "time": 835,
+    "timeDay": 728,
+    "timeWeek": 737,
+    "timeMonth": 832,
     "timeYear": 853,
     "dailyMinutesDown": {
       "2025-12-27": 24,
@@ -184,7 +184,8 @@
       "2026-07-05": 72,
       "2026-08-10": 4,
       "2026-08-09": 15,
-      "2026-08-24": 33
+      "2026-08-24": 33,
+      "2026-12-17": 0
     }
   }
 ]
