@@ -122,9 +122,9 @@
     "url": "https://www.justgoe.be/",
     "icon": "https://icons.duckduckgo.com/ip3/www.justgoe.be.ico",
     "slug": "just-goe",
-    "status": "up",
+    "status": "down",
     "uptime": "99.68%",
-    "uptimeDay": "82.84%",
+    "uptimeDay": "82.82%",
     "uptimeWeek": "97.55%",
     "uptimeMonth": "99.44%",
     "uptimeYear": "98.70%",
@@ -185,7 +185,8 @@
       "2026-08-10": 4,
       "2026-08-09": 15,
       "2026-08-24": 33,
-      "2026-12-17": 247
+      "2026-12-17": 247,
+      "2026-12-18": 0
     }
   }
 ]
