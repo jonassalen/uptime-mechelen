@@ -12,7 +12,7 @@
     "uptimeYear": "99.78%",
     "time": 1605,
     "timeDay": 1083,
-    "timeWeek": 1371,
+    "timeWeek": 1357,
     "timeMonth": 1553,
     "timeYear": 1597,
     "dailyMinutesDown": {
@@ -39,7 +39,7 @@
     "uptimeYear": "99.96%",
     "time": 1231,
     "timeDay": 795,
-    "timeWeek": 1562,
+    "timeWeek": 1418,
     "timeMonth": 1450,
     "timeYear": 1243,
     "dailyMinutesDown": {
@@ -52,14 +52,14 @@
     "icon": "https://icons.duckduckgo.com/ip3/visit.mechelen.be.ico",
     "slug": "visit",
     "status": "up",
-    "uptime": "99.35%",
+    "uptime": "99.36%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "98.37%",
     "uptimeYear": "98.19%",
     "time": 1708,
     "timeDay": 2324,
-    "timeWeek": 2314,
+    "timeWeek": 2195,
     "timeMonth": 2519,
     "timeYear": 1868,
     "dailyMinutesDown": {
@@ -87,7 +87,7 @@
     "uptimeYear": "99.78%",
     "time": 1029,
     "timeDay": 2058,
-    "timeWeek": 1946,
+    "timeWeek": 2021,
     "timeMonth": 1340,
     "timeYear": 1014,
     "dailyMinutesDown": {
@@ -108,7 +108,7 @@
     "uptimeYear": "99.75%",
     "time": 1004,
     "timeDay": 2104,
-    "timeWeek": 1939,
+    "timeWeek": 2035,
     "timeMonth": 1238,
     "timeYear": 1000,
     "dailyMinutesDown": {
@@ -122,16 +122,16 @@
     "url": "https://www.justgoe.be/",
     "icon": "https://icons.duckduckgo.com/ip3/www.justgoe.be.ico",
     "slug": "just-goe",
-    "status": "down",
-    "uptime": "99.64%",
-    "uptimeDay": "70.74%",
-    "uptimeWeek": "87.66%",
-    "uptimeMonth": "97.16%",
-    "uptimeYear": "98.51%",
+    "status": "up",
+    "uptime": "99.61%",
+    "uptimeDay": "31.74%",
+    "uptimeWeek": "81.41%",
+    "uptimeMonth": "95.72%",
+    "uptimeYear": "98.39%",
     "time": 836,
-    "timeDay": 610,
-    "timeWeek": 726,
-    "timeMonth": 810,
+    "timeDay": 632,
+    "timeWeek": 710,
+    "timeMonth": 806,
     "timeYear": 852,
     "dailyMinutesDown": {
       "2025-12-27": 24,
@@ -188,7 +188,7 @@
       "2026-12-17": 247,
       "2026-12-18": 575,
       "2026-12-19": 421,
-      "2026-12-20": 0
+      "2026-12-20": 630
     }
   }
 ]
