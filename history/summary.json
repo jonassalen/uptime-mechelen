@@ -124,10 +124,10 @@
     "slug": "just-goe",
     "status": "down",
     "uptime": "99.61%",
-    "uptimeDay": "56.25%",
-    "uptimeWeek": "81.41%",
-    "uptimeMonth": "95.72%",
-    "uptimeYear": "98.39%",
+    "uptimeDay": "51.40%",
+    "uptimeWeek": "80.72%",
+    "uptimeMonth": "95.56%",
+    "uptimeYear": "98.38%",
     "time": 836,
     "timeDay": 727,
     "timeWeek": 716,
@@ -189,7 +189,7 @@
       "2026-12-18": 575,
       "2026-12-19": 421,
       "2026-12-20": 630,
-      "2026-12-21": 0
+      "2026-12-21": 70
     }
   }
 ]
