@@ -12,7 +12,7 @@
     "uptimeYear": "99.78%",
     "time": 1606,
     "timeDay": 1589,
-    "timeWeek": 1440,
+    "timeWeek": 1456,
     "timeMonth": 1550,
     "timeYear": 1596,
     "dailyMinutesDown": {
@@ -39,7 +39,7 @@
     "uptimeYear": "99.96%",
     "time": 1230,
     "timeDay": 1142,
-    "timeWeek": 1419,
+    "timeWeek": 1315,
     "timeMonth": 1419,
     "timeYear": 1242,
     "dailyMinutesDown": {
@@ -59,7 +59,7 @@
     "uptimeYear": "98.19%",
     "time": 1712,
     "timeDay": 1833,
-    "timeWeek": 2318,
+    "timeWeek": 2404,
     "timeMonth": 2481,
     "timeYear": 1872,
     "dailyMinutesDown": {
@@ -87,7 +87,7 @@
     "uptimeYear": "99.78%",
     "time": 1033,
     "timeDay": 1741,
-    "timeWeek": 2208,
+    "timeWeek": 2290,
     "timeMonth": 1405,
     "timeYear": 1021,
     "dailyMinutesDown": {
@@ -108,7 +108,7 @@
     "uptimeYear": "99.75%",
     "time": 1006,
     "timeDay": 1544,
-    "timeWeek": 2119,
+    "timeWeek": 2162,
     "timeMonth": 1294,
     "timeYear": 1002,
     "dailyMinutesDown": {
@@ -122,15 +122,15 @@
     "url": "https://www.justgoe.be/",
     "icon": "https://icons.duckduckgo.com/ip3/www.justgoe.be.ico",
     "slug": "just-goe",
-    "status": "up",
+    "status": "down",
     "uptime": "99.56%",
-    "uptimeDay": "40.51%",
+    "uptimeDay": "50.58%",
     "uptimeWeek": "68.93%",
     "uptimeMonth": "92.85%",
     "uptimeYear": "98.15%",
     "time": 836,
     "timeDay": 696,
-    "timeWeek": 721,
+    "timeWeek": 727,
     "timeMonth": 790,
     "timeYear": 850,
     "dailyMinutesDown": {
