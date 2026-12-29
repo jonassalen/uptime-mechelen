@@ -122,16 +122,16 @@
     "url": "https://www.justgoe.be/",
     "icon": "https://icons.duckduckgo.com/ip3/www.justgoe.be.ico",
     "slug": "just-goe",
-    "status": "down",
-    "uptime": "99.55%",
-    "uptimeDay": "99.97%",
-    "uptimeWeek": "96.23%",
-    "uptimeMonth": "92.29%",
-    "uptimeYear": "98.11%",
+    "status": "up",
+    "uptime": "99.53%",
+    "uptimeDay": "67.46%",
+    "uptimeWeek": "92.91%",
+    "uptimeMonth": "91.22%",
+    "uptimeYear": "98.02%",
     "time": 835,
-    "timeDay": 667,
-    "timeWeek": 667,
-    "timeMonth": 749,
+    "timeDay": 650,
+    "timeWeek": 662,
+    "timeMonth": 746,
     "timeYear": 836,
     "dailyMinutesDown": {
       "2026-01-03": 17,
@@ -191,7 +191,7 @@
       "2026-12-21": 748,
       "2026-12-22": 712,
       "2026-12-23": 44,
-      "2026-12-29": 0
+      "2026-12-29": 469
     }
   }
 ]
