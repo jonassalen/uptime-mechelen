@@ -13,7 +13,7 @@
     "time": 1610,
     "timeDay": 1301,
     "timeWeek": 1427,
-    "timeMonth": 1537,
+    "timeMonth": 1536,
     "timeYear": 1599,
     "dailyMinutesDown": {
       "2026-03-16": 65,
@@ -39,7 +39,7 @@
     "time": 1232,
     "timeDay": 1301,
     "timeWeek": 1232,
-    "timeMonth": 1415,
+    "timeMonth": 1362,
     "timeYear": 1249,
     "dailyMinutesDown": {
       "2026-10-21": 203
@@ -59,7 +59,7 @@
     "time": 1727,
     "timeDay": 1900,
     "timeWeek": 2061,
-    "timeMonth": 2436,
+    "timeMonth": 2367,
     "timeYear": 1901,
     "dailyMinutesDown": {
       "2026-08-04": 570,
@@ -87,7 +87,7 @@
     "time": 1054,
     "timeDay": 2701,
     "timeWeek": 2153,
-    "timeMonth": 1751,
+    "timeMonth": 1766,
     "timeYear": 1058,
     "dailyMinutesDown": {
       "2026-10-22": 745,
@@ -108,7 +108,7 @@
     "time": 1024,
     "timeDay": 2186,
     "timeWeek": 1961,
-    "timeMonth": 1588,
+    "timeMonth": 1602,
     "timeYear": 1033,
     "dailyMinutesDown": {
       "2026-03-29": 181,
@@ -123,14 +123,14 @@
     "slug": "just-goe",
     "status": "up",
     "uptime": "99.51%",
-    "uptimeDay": "76.63%",
+    "uptimeDay": "80.71%",
     "uptimeWeek": "91.91%",
     "uptimeMonth": "90.43%",
     "uptimeYear": "97.96%",
     "time": 835,
     "timeDay": 573,
     "timeWeek": 593,
-    "timeMonth": 738,
+    "timeMonth": 729,
     "timeYear": 834,
     "dailyMinutesDown": {
       "2026-01-03": 17,
